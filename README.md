@@ -2,7 +2,7 @@
 
 ### 🦝 About me:
 
-- I am currently a front-end developer.
+- I am currently a full stack developer (React, TypeScript, Next.js, Node.js and NestJS).
 - I like about gamedev and sometimes in my spare time I study about.
 
 ##
